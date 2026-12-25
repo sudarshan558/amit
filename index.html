@@ -1,222 +1,401 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=633e8a61-8ba7-4fd1-b4fa-8c090ca5ddb4
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=925f13e3-c10a-4bd3-84d6-145c260a7db6
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Kalyan Satta</title>
 
-<title>Trade With Munaaf</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1966209607408684');
+fbq('track', 'PageView');
+</script>
 
 <style>
+*{box-sizing:border-box}
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
+html,body{
+    margin:0;
+    padding:0;
+    min-height:100%;
+    background:#07111b;
+    font-family:'Poppins',sans-serif;
 }
 
 body{
-background:#0f172a;
-display:flex;
-justify-content:center;
-align-items:center;
-min-height:100vh;
-color:#fff;
+    color:#fff;
 }
 
-/* CARD */
-
-.container{
-width:95%;
-max-width:420px;
-padding:30px 25px;
-border-radius:18px;
-
-background:rgba(255,255,255,0.05);
-backdrop-filter:blur(12px);
-
-border:1px solid rgba(255,255,255,0.08);
-
-box-shadow:0 20px 60px rgba(0,0,0,0.6);
-text-align:center;
+/* Extra top space so the card sits noticeably lower */
+.page{
+    width:100%;
+    min-height:100vh;
+    padding-top:85px;
+    padding-bottom:70px;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
 }
 
-/* LOGO */
+.card{
+    width:calc(100% - 32px);
+    max-width:650px;
+    background:#0d1c2a;
+    border:1px solid rgba(255,255,255,.07);
+    border-radius:0 0 26px 26px;
+    padding:28px 24px 30px;
+    text-align:center;
+    box-shadow:0 15px 45px rgba(0,0,0,.45);
+}
+
+.profile{
+    position:relative;
+    width:132px;
+    height:132px;
+    margin:0 auto 20px;
+}
+
+.logo-ring{
+    width:132px;
+    height:132px;
+    padding:5px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#bf953f,#fff2a8,#b38728,#fff3a6,#aa771c);
+    box-shadow:0 0 25px rgba(255,205,60,.38);
+}
 
 .logo{
-width:80px;
-height:80px;
-border-radius:50%;
-border:2px solid #FFD700;
-margin-bottom:12px;
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    border-radius:50%;
+    background:#101b27;
 }
 
-/* TEXT */
-
-h1{
-font-size:22px;
-color:#FFD700;
-margin-bottom:6px;
+.verified{
+    position:absolute;
+    right:-1px;
+    bottom:4px;
+    width:31px;
+    height:31px;
+    border-radius:50%;
+    background:#009fe3;
+    border:3px solid #0d1c2a;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:13px;
 }
 
-h2{
-font-size:15px;
-opacity:0.9;
-margin-bottom:10px;
+.title{
+    margin:0 0 16px;
+    font-size:32px;
+    line-height:1.2;
+    font-weight:700;
+    letter-spacing:-.5px;
 }
 
-.sub{
-font-size:13px;
-opacity:0.7;
-margin-bottom:18px;
+.subscribers{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding:8px 18px;
+    margin-bottom:16px;
+    border-radius:28px;
+    color:#16a9ff;
+    background:rgba(0,136,204,.16);
+    border:1px solid rgba(0,168,255,.12);
+    font-size:17px;
 }
 
-/* BUTTON */
+.subscribers i{font-size:8px}
 
-.btn{
-display:block;
-text-decoration:none;
-background:#22c55e;
-color:#000;
-font-weight:700;
-padding:16px;
-border-radius:10px;
-margin:12px 0;
-transition:0.3s;
+.recent{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding:10px 20px;
+    margin-bottom:22px;
+    border-radius:28px;
+    color:#ff9d0b;
+    background:rgba(255,145,0,.12);
+    border:1px solid rgba(255,158,0,.38);
+    font-size:16px;
+    font-weight:600;
 }
 
-.btn:hover{
-background:#16a34a;
-transform:scale(1.03);
+.features{
+    background:#15283a;
+    border-radius:18px;
+    padding:15px 20px;
+    margin-bottom:20px;
+    text-align:left;
 }
 
-/* TRUST BOX */
-
-.trust{
-background:rgba(0,255,150,0.08);
-padding:10px;
-border-radius:10px;
-font-size:13px;
-margin-bottom:15px;
-border:1px solid rgba(0,255,150,0.2);
+.feature{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    min-height:43px;
+    color:#d9dee5;
+    font-size:16px;
 }
 
-/* LIST */
-
-.points{
-list-style:none;
-font-size:14px;
-text-align:left;
-margin:15px 0;
+.feature i{
+    width:25px;
+    text-align:center;
+    flex:0 0 25px;
 }
 
-.points li{
-margin:8px 0;
+.fire{color:#ff9800}
+.target{color:#ff4050}
+.star{color:#ffd000}
+
+.cta{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:13px;
+    min-height:72px;
+    margin-bottom:20px;
+    border-radius:17px;
+    text-decoration:none;
+    color:#fff;
+    background:linear-gradient(135deg,#009fe3,#0bb7ee);
+    box-shadow:0 7px 25px rgba(0,160,230,.38);
+    font-size:20px;
+    font-weight:700;
+    transition:.2s ease;
 }
 
-/* URGENCY */
-
-.timer{
-margin-top:10px;
-font-size:13px;
-color:#facc15;
+.cta:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 30px rgba(0,160,230,.48);
 }
 
-/* SOCIAL PROOF */
+.cta i{font-size:24px}
 
-.proof{
-margin-top:12px;
-font-size:12px;
-opacity:0.7;
+.disclaimer{
+    text-align:left;
+    padding:15px 17px;
+    margin-bottom:18px;
+    border-radius:12px;
+    background:rgba(160,35,70,.12);
+    border:1px solid rgba(255,55,80,.34);
 }
 
-/* FOOTER BRAND */
-
-.footer{
-margin-top:20px;
-font-size:12px;
-opacity:0.6;
+.disclaimer-title{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#ff4050;
+    font-size:15px;
+    font-weight:700;
+    margin-bottom:6px;
 }
 
-.footer a{
-color:#38bdf8;
-text-decoration:none;
-font-weight:600;
+.disclaimer-text{
+    color:#aeb6c1;
+    font-size:12px;
+    line-height:1.45;
 }
 
-.footer a:hover{
-text-decoration:underline;
+.secure{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    margin-bottom:20px;
+    color:#aeb9c5;
+    font-size:14px;
 }
 
-/* RISK */
+.secure i{color:#ffd000}
 
-.risk{
-margin-top:10px;
-font-size:11px;
-opacity:0.5;
+.powered{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:9px 20px;
+    border:1px solid rgba(255,255,255,.13);
+    border-radius:30px;
+    background:#142337;
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
 }
 
+.powered .brand{
+    color:#00bfff;
+    font-weight:700;
+}
+
+/* Mobile */
+@media(max-width:520px){
+    .page{
+        padding-top:70px;
+        padding-bottom:55px;
+    }
+
+    .card{
+        width:100%;
+        border-radius:0 0 25px 25px;
+        padding:28px 20px 28px;
+    }
+
+    .profile,.logo-ring{
+        width:105px;
+        height:105px;
+    }
+
+    .verified{
+        width:27px;
+        height:27px;
+        font-size:11px;
+    }
+
+    .title{
+        font-size:29px;
+        margin-bottom:15px;
+    }
+
+    .subscribers{
+        font-size:16px;
+        padding:8px 17px;
+    }
+
+    .recent{
+        font-size:15px;
+        padding:9px 17px;
+    }
+
+    .features{
+        padding:12px 15px;
+    }
+
+    .feature{
+        font-size:15px;
+        gap:12px;
+    }
+
+    .cta{
+        min-height:68px;
+        font-size:18px;
+    }
+}
 </style>
 </head>
 
 <body>
+<div class="page">
+    <div class="card">
 
-<div class="container">
+        <div class="profile">
+            <div class="logo-ring">
+                <img class="logo"
+                     src="https://i.ibb.co/MrzYLdW/g-SDt9-Teopq-X3-Bpao7-BFyo-k9z-So2-OIEm-Bdb-Sj-Ke-SUy-Li1-Xo-LMe-WX2-BLZ-7-Ctshi-v-M66-UUZi-Z9-Kg-RO8-KJJN5uds.jpg"
+                     alt="AMIT KUMAR Logo">
+            </div>
+            <div class="verified">
+                <i class="fa-solid fa-check"></i>
+            </div>
+        </div>
 
-<img src="https://i.ibb.co/HThtfpR7/Whats-App-Image-2026-01-30-at-8-54-08-PM.jpg" class="logo">
+        <h1 class="title">Aditya Kalyan Satta</h1>
 
-<h1>TRADE WITH MUNAAF</h1>
-<h2>NIFTY • BANKNIFTY • OPTIONS</h2>
+        <div class="subscribers">
+            <i class="fa-solid fa-circle"></i>
+            200,000 subscribers
+        </div>
 
-<p class="sub">
-Daily Intraday Trading Signals & Analysis
-</p>
+        <div>
+            <div class="recent">
+                <i class="fa-solid fa-fire"></i>
+                18,432 logon ne abhi join kiya
+            </div>
+        </div>
 
-<!-- TOP BUTTON -->
-<a href="https://t.me/+2PsKWi3L1Uk3NjZl" class="btn">
-🚀 Join Free Telegram Channel
-</a>
+        <div class="features">
+            <div class="feature">
+                <i class="fa-solid fa-fire fire"></i>
+                <span>फरीदाबाद से दिसावर</span>
+            </div>
 
-<div class="trust">
-✔ Trusted by 5,000+ Traders <br>
-✔ Daily Consistent Setups
+            <div class="feature">
+                <i class="fa-solid fa-bullseye target"></i>
+                <span>रोजाना 4 में से 3 लोकेशन पास</span>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-star star"></i>
+                <span>महीने में 26/27 दिन पासिंग का वादा</span>
+            </div>
+        </div>
+
+        <a class="cta"
+           href="https://t.me/+QWZ1Fx70XnQzN2E1"
+           target="_blank"
+           rel="noopener noreferrer"
+           onclick="fbq('track', 'Subscribe');">
+            <i class="fa-brands fa-telegram"></i>
+            JOIN TELEGRAM CHANNEL
+        </a>
+
+        <div class="disclaimer">
+            <div class="disclaimer-title">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                Disclaimer
+            </div>
+            <div class="disclaimer-text">
+                All content shared on this channel is purely for educational and informational purposes.
+                Trading in stocks and derivatives involves risk. Please consult a SEBI-registered
+                financial advisor before making investment decisions.
+            </div>
+        </div>
+
+        <div class="secure">
+            <i class="fa-solid fa-lock"></i>
+            100% Free &amp; Secure Channel Access
+        </div>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1171275575259803');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1171275575259803&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+    </div>
 </div>
-
-<ul class="points">
-<li>✔ 5–7 High Probability Trades</li>
-<li>✔ Exact Entry, SL & Target</li>
-<li>✔ Beginner Friendly Guidance</li>
-<li>✔ Live Market Updates</li>
-</ul>
-
-<!-- BOTTOM BUTTON -->
-<a href="https://t.me/+2PsKWi3L1Uk3NjZl" class="btn">
-🚀 Join Free Telegram Channel
-</a>
-
-<div class="timer">
-⏳ Free Access Closing Soon
-</div>
-
-<div class="proof">
-📈 Limited Seats • Active Community
-</div>
-
-<p class="risk">
-⚠ Market investments are subject to risk
-</p>
-
-<!-- CLEAN FOOTER -->
-<div class="footer">
-Powered by 
-<a href="https://t.me/+3XoqJNLxYHswNTc1" target="_blank">
-AdsBuild Agency
-</a>
-</div>
-
-</div>
-
 </body>
 </html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="633e8a61-8ba7-4fd1-b4fa-8c090ca5ddb4" data-app-host="app.netlify.com" data-account-tier="free"></script>
